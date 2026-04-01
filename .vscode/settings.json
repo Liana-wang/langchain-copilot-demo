@@ -1,0 +1,5 @@
+{
+    "python.defaultInterpreterPath": "apps/agent/.venv/bin/python",
+    "python.pythonPath": "apps/agent/.venv/bin/python",
+    "python.venvPath": "apps/agent"
+}

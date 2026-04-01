@@ -1,0 +1,11 @@
+{
+  "executionEnvironments": [
+    {
+      "root": "apps/agent",
+      "pythonVersion": "3.13",
+      "extraPaths": ["src"],
+      "venvPath": "apps/agent",
+      "venv": ".venv"
+    }
+  ]
+}
